@@ -1,0 +1,6 @@
+check: succeeded
+wake-queue: 1796317994	1	check	contribution-	check: contributions delivery 
+pending: ["comment:12:2026-09-16T08:01:00Z:"]
+notified: ["comment:12:2026-09-16T08:01:00Z:"]
+not ok - a blank contribution key was queued
+not ok - 1 contribution regressions

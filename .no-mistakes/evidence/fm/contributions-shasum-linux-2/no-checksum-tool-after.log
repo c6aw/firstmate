@@ -1,0 +1,5 @@
+check: reported failure
+wake-queue: 
+pending: ["comment:12:2026-09-16T08:01:00Z:"]
+notified: []
+ok - with no checksum tool the signal stays pending and no blank-key wake is queued
