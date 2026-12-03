@@ -1,0 +1,45 @@
+== base lib + new test, bash 5.2.37
+1..8
+ok - fm_dirname_to and fm_basename_to match dirname and basename on every edge case
+ok - fm_epoch_seconds_to reads the clock like date +%s and forks date at most as often
+not ok - epoch boundary differs under /tmp/fm-bash-build.bncFrU/src-5.2.37/bash (C):
+read 1796319845 just after the realtime clock reached 1796319846.000002
+read 1796319846 just after the realtime clock reached 1796319847.000004
+read 1796319847 just after the realtime clock reached 1796319848.000001
+exit=1
+== head, 5.2.37(1)-release
+1..8
+ok - fm_dirname_to and fm_basename_to match dirname and basename on every edge case
+ok - fm_epoch_seconds_to reads the clock like date +%s and forks date at most as often
+ok - fm_epoch_seconds_to never reads a second earlier than the realtime clock
+ok - signal seen paths and absolute lock paths are byte-identical to the dirname/basename/tr forms
+ok - recovery marker reads accept exactly the one-line records wc -l accepted
+ok - window_to_task resolves every recorded window exactly as the grep/tail/cut pipeline did
+ok - classify stat helpers resolve the kernel name once per process
+ok - status identity and size come from one stat read and match the single helpers
+FM_TEST_COMPLETE
+exit=0
+== head, 5.3.20(1)-release
+1..8
+ok - fm_dirname_to and fm_basename_to match dirname and basename on every edge case
+ok - fm_epoch_seconds_to reads the clock like date +%s and forks date at most as often
+ok - fm_epoch_seconds_to never reads a second earlier than the realtime clock
+ok - signal seen paths and absolute lock paths are byte-identical to the dirname/basename/tr forms
+ok - recovery marker reads accept exactly the one-line records wc -l accepted
+ok - window_to_task resolves every recorded window exactly as the grep/tail/cut pipeline did
+ok - classify stat helpers resolve the kernel name once per process
+ok - status identity and size come from one stat read and match the single helpers
+FM_TEST_COMPLETE
+exit=0
+== head, 4.4.18(1)-release
+1..8
+ok - fm_dirname_to and fm_basename_to match dirname and basename on every edge case
+ok - fm_epoch_seconds_to reads the clock like date +%s and forks date at most as often
+ok - fm_epoch_seconds_to never reads a second earlier than the realtime clock
+ok - signal seen paths and absolute lock paths are byte-identical to the dirname/basename/tr forms
+ok - recovery marker reads accept exactly the one-line records wc -l accepted
+ok - window_to_task resolves every recorded window exactly as the grep/tail/cut pipeline did
+ok - classify stat helpers resolve the kernel name once per process
+ok - status identity and size come from one stat read and match the single helpers
+FM_TEST_COMPLETE
+exit=0

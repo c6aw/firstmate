@@ -1,0 +1,12 @@
+[base] bash 5.2.37(1)-release: 0/30 just-written files aged 999999 (ages: 1 1 1 1 0 1 0 1 1 1 1 1 0 1 1 1 1 1 0 1 0 1 1 1 1 1 1 1 1 0)
+  exit=0
+[head] bash 5.2.37(1)-release: 0/30 just-written files aged 999999 (ages: 0 0 0 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 0 0 1 0 1 0 1 1)
+  exit=0
+[base] bash 5.3.20(1)-release: 0/30 just-written files aged 999999 (ages: 1 1 0 0 1 1 1 1 1 1 1 1 1 1 1 0 1 0 1 1 0 1 1 0 1 1 1 1 0 1)
+  exit=0
+[head] bash 5.3.20(1)-release: 0/30 just-written files aged 999999 (ages: 1 1 1 1 1 1 1 1 1 1 0 1 1 1 1 1 0 1 1 1 0 0 0 0 1 1 1 1 0 1)
+  exit=0
+[base] bash 4.4.18(1)-release: 0/30 just-written files aged 999999 (ages: 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 1 0 1 0 0 0 1 1 1 0)
+  exit=0
+[head] bash 4.4.18(1)-release: 0/30 just-written files aged 999999 (ages: 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0)
+  exit=0

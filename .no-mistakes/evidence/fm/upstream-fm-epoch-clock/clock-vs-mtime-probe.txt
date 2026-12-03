@@ -1,0 +1,5 @@
+CONFIG_HZ=1000; each line: file written right after a realtime second boundary, then fm_epoch_seconds_to, then stat mtime
+[base lib] bash 5.2.37(1)-release: helper clock read behind a just-written file mtime 2/15 times
+[head lib] bash 5.2.37(1)-release: helper clock read behind a just-written file mtime 0/15 times
+[base lib] bash 5.3.20(1)-release: helper clock read behind a just-written file mtime 0/15 times
+[head lib] bash 5.3.20(1)-release: helper clock read behind a just-written file mtime 0/15 times
