@@ -1,0 +1,24 @@
+## S2: issue repro - forged record argv /bin/sh -c 'touch PWNED'
+adapter=quota
+argc=3
+argv:
+/bin/sh
+-c
+touch $LAB/PWNED
+--- start forged:
+error: argv refused: it must start with the installed quota adapter script and its listener verb (source forged)
+start exit=1
+--- reconcile:
+reconciled: published=1 started=0 stopped=0 uncertain=0 failed=1
+reconcile exit=1
+PWNED absent: forged argv never executed
+forged record kept (not deleted)
+
+## S3: forged record names a real adapter script but wrong verb / another adapter's script
+--- start forged2:
+error: argv refused: it must start with the installed quota adapter script and its listener verb (source forged2)
+exit=1
+--- start forged3:
+error: argv refused: it must start with the installed when adapter script and its listener verb (source forged3)
+exit=1
+no PWNED files

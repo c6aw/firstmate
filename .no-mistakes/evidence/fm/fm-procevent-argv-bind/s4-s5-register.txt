@@ -1,0 +1,27 @@
+## S4: register refuses other shapes
+error: argv refused: it must start with the installed quota adapter script and its listener verb
+exit=1
+error: argv refused: it must start with the installed quota adapter script and its listener verb
+exit=1
+error: argv refused: it must start with the installed quota adapter script and its listener verb
+exit=1
+error: argv refused: it must start with the installed lib adapter script and its listener verb
+exit=1
+no r1-r4 records written
+
+## S5: built-in listener shapes accepted
+quota listener-verb: poll
+lavish listener-verb: poll
+remote-reply listener-verb: source
+when listener-verb: run
+registered: ok-quota (quota)
+exit=0
+registered: ok-lavish (lavish)
+exit=0
+registered: ok-rr (remote-reply)
+exit=0
+registered: ok-alias (quota)
+exit=0 (symlink alias resolving to installed adapter)
+$LAB/alias.sh
+after retire:
+no sources registered
