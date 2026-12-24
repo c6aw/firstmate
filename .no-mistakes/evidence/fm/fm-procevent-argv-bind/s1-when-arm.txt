@@ -13,6 +13,6 @@ when-demo
 ## S1 cont: reconcile starts the when runner
 reconciled: published=0 started=1 stopped=0 uncertain=0 failed=0
 reconcile exit=0
--rw-r--r-- 1 c6aw-worker c6aw-worker 0 Dec 19 12:23 $LAB/when-fired
+-rw-r--r-- 1 <user> <user> 0 Dec 19 12:23 $LAB/when-fired
 when-demo.57-576960629.last-launch
 when-demo.source
